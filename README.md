@@ -65,3 +65,23 @@ The system operates via a clear pipeline that takes an uploaded food image, iden
 ├── templates/
 │   └── index.html              # Frontend UI dashboard template
 └── static/                     # CSS, JS, and image assets
+
+
+```
+## 👨‍💻 Author
+
+**Sai Lakshmi Rajulapati**  
+B.Tech in CSE (Data Science)
+
+<a href="https://www.linkedin.com/in/sai-lakshmi-rajulapati/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" height="32" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/SAI-798" target="_blank">
+  <img src="https://img.icons8.com/fluency/48/github.png" width="32" height="32" alt="GitHub" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:sailakshmirajulapati@gmail.com" target="_blank">
+  <img src="https://img.icons8.com/color/48/gmail-new.png" width="32" height="32" alt="Gmail" />
+</a>
+
